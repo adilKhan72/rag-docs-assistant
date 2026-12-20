@@ -17,7 +17,7 @@ flowchart LR
         K --> F
         F --> G{Enough evidence?}
         G -- no --> N[“I don't know” + closest sources]
-        G -- yes --> L[LLM answer with [n] citations]
+        G -- yes --> L["LLM answer with [n] citations"]
         L --> C[Citation check:<br/>every claim cites a retrieved chunk]
     end
     PG --- V & K
